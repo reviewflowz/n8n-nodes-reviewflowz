@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Review events carry `reinstated_at`, the date a removed review was seen back on its platform, and
+  `removed_at` is now kept once the review is back.
+
 ## 0.1.2
 
 - Send review request adds the customer whatever the campaign's state, as an integration does. While the
